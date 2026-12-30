@@ -1,0 +1,12 @@
+{
+  "name": "cbe-loans-app",
+  "version": "1.0.0",
+  "description": "Commercial Bank of Ethiopia multi-step loan application with Telegram approval",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
